@@ -1,0 +1,23 @@
+{
+  "Buy & Hold":{
+    "final_value":10285.3821523248,
+    "total_return":9.2853821523,
+    "annual_volatility":0.2845611737,
+    "sharpe_like":0.9629944757,
+    "max_drawdown":-0.3851592963
+  },
+  "Stay in Cash":{
+    "final_value":1000.0,
+    "total_return":0.0,
+    "annual_volatility":0.0,
+    "sharpe_like":0.0,
+    "max_drawdown":0.0
+  },
+  "20-day MA":{
+    "final_value":12174.3871675359,
+    "total_return":11.1743871675,
+    "annual_volatility":0.1852103156,
+    "sharpe_like":1.4445429783,
+    "max_drawdown":-0.2247450363
+  }
+}
